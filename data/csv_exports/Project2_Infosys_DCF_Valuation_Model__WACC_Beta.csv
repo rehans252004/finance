@@ -1,0 +1,30 @@
+"CAPM, WACC & BETA UNLEVERING / RELEVERING",,,
+Cost of Capital Estimation & Capital Structure Inputs | Infosys Limited,,,
+,,,
+Parameter,Value,Unit,Basis / Source
+1. COST OF EQUITY (CAPM),,,
+Risk-Free Rate (Rf),0.068,%,10-Year Indian G-Sec Yield proxy (~6.8%)
+Equity Risk Premium (ERP),0.065,%,India long-term equity risk premium
+Levered Equity Beta (βL),0.95,x,Historical 5Y beta vs. Nifty 50
+Cost of Equity (Ke = Rf + β × ERP),'=B6+B8*B7,%,CAPM output
+,,,
+2. COST OF DEBT & TAX RATE,,,
+Pre-Tax Cost of Debt (Kd),0.075,%,Corporate borrowing / lease rate proxy
+Effective Tax Rate (T),0.25,%,Statutory Indian corporate tax rate
+After-Tax Cost of Debt (Kd × (1-T)),'=B12*(1-B13),%,Tax shield adjusted
+Net Debt (Total Debt − Cash & Inv.),-35000,₹ Cr,Infosys holds strong net cash position
+Current Share Price (CMP),1850,₹/sh,Update with live NSE close price
+Diluted Shares Outstanding,415,Cr,Approx. diluted share count
+Market Capitalisation (Equity Value),'=B16*B17,₹ Cr,Market value of equity (E)
+Enterprise Value (EV = E + Net Debt),'=B18+B15,₹ Cr,Market-implied EV
+Gross Debt / Lease Liabilities (D),8200,₹ Cr,Used for WACC capital weight
+Total Capital (D + E),'=B20+B18,₹ Cr,Market value capital base
+Weight of Equity (We = E / (D+E)),'=B18/B21,%,
+Weight of Debt (Wd = D / (D+E)),'=B20/B21,%,
+WACC (Weighted Avg. Cost of Capital),'=B22*B9+B23*B14,%,Discount rate for DCF model
+,,,
+3. BETA UNLEVERING & RELEVERING,,,
+Current Debt-to-Equity (D/E),'=B20/B18,x,Market value D/E
+Unlevered (Asset) Beta (βU),'=B8/(1+(1-B13)*B27),x,βU = βL / [1 + (1-T) × (D/E)]
+Target Debt-to-Equity (D/E),0.15,x,Hypothetical target capital structure
+Relevered Equity Beta (βL'),'=B28*(1+(1-B13)*B29),x,βL' = βU × [1 + (1-T) × Target D/E]

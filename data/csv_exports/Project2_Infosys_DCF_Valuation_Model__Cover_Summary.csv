@@ -1,0 +1,24 @@
+PROJECT 2: COMPANY VALUATION & DCF MODELLING,,,,,,
+Infosys Limited (NSE: INFY) | Consolidated Basis | INR Crore (Except Per-Share Data),,,,,,
+,,,,,,
+PROJECT OVERVIEW,,,,,,
+Company,Infosys Limited (NSE: INFY | BSE: 500209),,,,,
+Prepared By,Mohammed Rehan S,,,,,
+Submission Email,mentor@edufyitechsolutions.in,,,,,
+Submission Deadline,"January 15, 2027",,,,,
+Valuation Date,December 2026 (Illustrative Educational Model),,,,,
+Primary Note,Blue cells = hard-coded inputs; replace with live NSE market price & latest annual report figures before submission.,,,,,
+,,,,,,
+VALUATION FOOTBALL FIELD SUMMARY,,,,,,
+Valuation Method,Implied EV (₹ Cr),Net Debt (₹ Cr),Equity Value (₹ Cr),Implied Share Price (₹),Current Price (₹),Upside / (Downside)
+DCF — Perpetual Growth Method,'='DCF Model'!C27,'='WACC & Beta'!B15,'=B14-C14,'=D14/'WACC & Beta'!B17,'='WACC & Beta'!B16,'=(E14-F14)/F14
+Relative — EV/EBITDA Median,'='Comparable Valuation'!F11*'DCF Model'!B7,'='WACC & Beta'!B15,'=B15-C15,'=D15/'WACC & Beta'!B17,'='WACC & Beta'!B16,'=(E15-F15)/F15
+Relative — EV/Revenue Median,'='Comparable Valuation'!E11*'DCF Model'!B6,'='WACC & Beta'!B15,'=B16-C16,'=D16/'WACC & Beta'!B17,'='WACC & Beta'!B16,'=(E16-F16)/F16
+Relative — P/E Median,,,'='Comparable Valuation'!G11*'DCF Model'!B13,'=D17/'WACC & Beta'!B17,'='WACC & Beta'!B16,'=(E17-F17)/F17
+Asset-Based — Book Value,,,'='Comparable Valuation'!B18,'=D18/'WACC & Beta'!B17,'='WACC & Beta'!B16,'=(E18-F18)/F18
+,,,,,,
+,,,,,,
+COLOR CODING LEGEND,,,,,,
+Blue Text,Hard-coded market & historical inputs,,,,,
+Black Text,Same-sheet formulas,,,,,
+Green Text,Cross-sheet formula links,,,,,

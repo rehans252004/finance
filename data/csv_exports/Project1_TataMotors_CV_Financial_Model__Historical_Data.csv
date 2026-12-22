@@ -1,0 +1,47 @@
+HISTORICAL FINANCIAL STATEMENTS (CONSOLIDATED),,,,
+Tata Motors Limited (Commercial Vehicles) | FY24E–FY26A | INR Crore,,,,
+,,,,
+Line Item (₹ Crore),FY24 (Est.),FY25A,FY26A,Source / Notes
+INCOME STATEMENT,,,,
+Revenue from Operations,78791,76359,83855,FY26 & FY25 per Annual Report; FY24 est.
+Operating Expenses (excl. D&A),70439,67502,73541,Derived from EBITDA margins
+EBITDA,'=B6-B7,'=C6-C7,'=D6-D7,"FY26 = ₹10,314 Cr (12.3% margin)"
+Depreciation & Amortisation (D&A),1576,1603,1761,FY26 ~2.1% of revenue (EBIT 10.2%)
+EBIT (Operating Profit),'=B8-B9,'=C8-C9,'=D8-D9,"FY26 = ₹8,553 Cr (10.2% margin)"
+Finance Costs,980,1020,720,Reduced with lower gross debt
+Other Income / (Exceptional Items),-150,-320,-3793,FY26 incl. exceptional items (~₹3.7K Cr)
+Profit Before Tax (PBT),'=B10-B11+B12,'=C10-C11+C12,'=D10-D11+D12,
+Tax Expense,1410,1480,1010,Effective tax adjustment
+Profit After Tax (PAT),'=B13-B14,'=C13-C14,'=D13-D14,"FY26 reported consolidated PAT = ₹3,030 Cr"
+,,,,
+BALANCE SHEET — ASSETS,,,,
+"Property, Plant & Equipment (Net PP&E)",13200,13850,14600,Indicative CV fixed asset base
+Intangibles & R&D Assets,3900,4100,4350,"FY26 R&D spend = ₹1,767 Cr"
+Other Non-Current Assets,5400,6200,8100,Incl. strategic investments
+Total Non-Current Assets,'=SUM(B18:B20),'=SUM(C18:C20),'=SUM(D18:D20),
+Inventories,6800,6500,7100,Normalized working capital
+Trade Receivables,4100,3900,4250,Controlled credit cycle
+Cash & Cash Equivalents,5800,7900,15200,"FY26 net cash position = ₹13,713 Cr"
+Other Current Assets,2400,2500,2800,
+Total Current Assets,'=SUM(B22:B25),'=SUM(C22:C25),'=SUM(D22:D25),
+Total Assets,'=B21+B26,'=C21+C26,'=D21+D26,
+,,,,
+BALANCE SHEET — EQUITY & LIABILITIES,,,,
+Share Capital,736,736,736,FV ₹2/share (~368 Cr shares)
+Reserves & Surplus,13664,17464,21264,Strengthened by retained earnings
+Total Equity,'=SUM(B30:B31),'=SUM(C30:C31),'=SUM(D30:D31),
+Long-Term Debt,4800,3100,950,Deleveraged balance sheet
+Other Non-Current Liabilities,3600,3700,4100,Lease liabilities & provisions
+Total Non-Current Liabilities,'=SUM(B33:B34),'=SUM(C33:C34),'=SUM(D33:D34),
+Trade Payables,11200,12100,13800,Strong vendor terms
+Short-Term Debt,2100,1400,537,"Gross debt ~₹1,487 Cr vs Cash"
+Other Current Liabilities,5500,6450,15013,Incl. Indonesia order customer advance
+Total Current Liabilities,'=SUM(B36:B38),'=SUM(C36:C38),'=SUM(D36:D38),
+Total Equity & Liabilities,'=B32+B35+B39,'=C32+C35+C39,'=D32+D35+D39,
+Balance Check (Assets - E&L),'=B27-B40,'=C27-C40,'=D27-D40,Must equal 0.00
+,,,,
+CASH FLOW SUMMARY,,,,
+Cash Flow from Operations (CFO),7600,8200,15100,Strong cash conversion + advances
+Capital Expenditure (CapEx),-2400,-2300,-2700,FY26 FCF ≈ ₹12.4K Cr (CFO - CapEx)
+Cash Flow from Financing (CFF),-3400,-3800,-5100,Debt repayment + dividends
+Net Change in Cash,'=SUM(B44:B46),'=SUM(C44:C46),'=SUM(D44:D46),

@@ -1,0 +1,24 @@
+INTEGRATED 3-STATEMENT FINANCIAL MODEL (FY24E – FY31E),,,,,,,,
+"Linked Profit & Loss, Balance Sheet & Cash Flow Summary | INR Crore",,,,,,,,
+,,,,,,,,
+Line Item (₹ Crore),FY24E,FY25A,FY26A,FY27E,FY28E,FY29E,FY30E,FY31E
+INCOME STATEMENT FORECAST,,,,,,,,
+Revenue from Operations,'='Historical Data'!B6,'='Historical Data'!C6,'='Historical Data'!D6,'=D6*(1+'Cover & Assumptions'!B19),'=E6*(1+'Cover & Assumptions'!C19),'=F6*(1+'Cover & Assumptions'!D19),'=G6*(1+'Cover & Assumptions'!E19),'=H6*(1+'Cover & Assumptions'!F19)
+EBITDA,'='Historical Data'!B8,'='Historical Data'!C8,'='Historical Data'!D8,'=E6*'Cover & Assumptions'!B20,'=F6*'Cover & Assumptions'!C20,'=G6*'Cover & Assumptions'!D20,'=H6*'Cover & Assumptions'!E20,'=I6*'Cover & Assumptions'!F20
+Depreciation & Amortisation,'='Historical Data'!B9,'='Historical Data'!C9,'='Historical Data'!D9,'=E6*'Cover & Assumptions'!B21,'=F6*'Cover & Assumptions'!C21,'=G6*'Cover & Assumptions'!D21,'=H6*'Cover & Assumptions'!E21,'=I6*'Cover & Assumptions'!F21
+EBIT (Operating Profit),'=B7-B8,'=C7-C8,'=D7-D8,'=E7-E8,'=F7-F8,'=G7-G8,'=H7-H8,'=I7-I8
+Finance Costs,'='Historical Data'!B11,'='Historical Data'!C11,'='Historical Data'!D11,'=D10*0.95,'=E10*0.95,'=F10*0.95,'=G10*0.95,'=H10*0.95
+Other Income / (Exceptional),'='Historical Data'!B12,'='Historical Data'!C12,'='Historical Data'!D12,0,0,0,0,0
+Profit Before Tax (PBT),'=B9-B10+B11,'=C9-C10+C11,'=D9-D10+D11,'=E9-E10+E11,'=F9-F10+F11,'=G9-G10+G11,'=H9-H10+H11,'=I9-I10+I11
+Tax Expense,'='Historical Data'!B14,'='Historical Data'!C14,'='Historical Data'!D14,'=E12*'Cover & Assumptions'!B22,'=F12*'Cover & Assumptions'!C22,'=G12*'Cover & Assumptions'!D22,'=H12*'Cover & Assumptions'!E22,'=I12*'Cover & Assumptions'!F22
+Profit After Tax (PAT),'=B12-B13,'=C12-C13,'=D12-D13,'=E12-E13,'=F12-F13,'=G12-G13,'=H12-H13,'=I12-I13
+,,,,,,,,
+CASH FLOW & BALANCE SHEET SUMMARY,,,,,,,,
+Operating Cash Flow (CFO),'='Historical Data'!B44,'='Historical Data'!C44,'='Historical Data'!D44,'=E14+E8,'=F14+F8,'=G14+G8,'=H14+H8,'=I14+I8
+Capital Expenditure (CapEx),'='Historical Data'!B45,'='Historical Data'!C45,'='Historical Data'!D45,'=-E6*'Cover & Assumptions'!B23,'=-F6*'Cover & Assumptions'!C23,'=-G6*'Cover & Assumptions'!D23,'=-H6*'Cover & Assumptions'!E23,'=-I6*'Cover & Assumptions'!F23
+Free Cash Flow (FCF = CFO + CapEx),'=B17+B18,'=C17+C18,'=D17+D18,'=E17+E18,'=F17+F18,'=G17+G18,'=H17+H18,'=I17+I18
+Dividends Paid,'=-1100,'=-1350,'=-1473,'=-E14*'Cover & Assumptions'!B24,'=-F14*'Cover & Assumptions'!C24,'=-G14*'Cover & Assumptions'!D24,'=-H14*'Cover & Assumptions'!E24,'=-I14*'Cover & Assumptions'!F24
+Total Debt (LT + ST),'='Historical Data'!B33+'Historical Data'!B37,'='Historical Data'!C33+'Historical Data'!C37,'='Historical Data'!D33+'Historical Data'!D37,'=D21*0.95,'=E21*0.95,'=F21*0.95,'=G21*0.95,'=H21*0.95
+Ending Cash & Equivalents,'='Historical Data'!B24,'='Historical Data'!C24,'='Historical Data'!D24,'=D22+E19+E20,'=E22+F19+F20,'=F22+G19+G20,'=G22+H19+H20,'=H22+I19+I20
+Total Equity,'='Historical Data'!B32,'='Historical Data'!C32,'='Historical Data'!D32,'=D23+E14+E20,'=E23+F14+F20,'=F23+G14+G20,'=G23+H14+H20,'=H23+I14+I20
+Net Debt / (Net Cash),'=B21-B22,'=C21-C22,'=D21-D22,'=E21-E22,'=F21-F22,'=G21-G22,'=H21-H22,'=I21-I22

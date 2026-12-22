@@ -1,0 +1,24 @@
+PROJECT 1: FINANCIAL STATEMENT ANALYSIS & INTEGRATED MODEL,,,,,,
+Tata Motors Limited (Commercial Vehicles) | Consolidated Basis | INR Crore,,,,,,
+,,,,,,
+PROJECT OVERVIEW,,,,,,
+Company,Tata Motors Limited (Commercial Vehicles — formerly TML Commercial Vehicles Ltd.),,,,,
+Prepared By,Mohammed Rehan S,,,,,
+Submission Email,mentor@edufyitechsolutions.in,,,,,
+Submission Deadline,"January 15, 2027",,,,,
+Primary Source,2nd Integrated Annual Report FY26 (Consolidated Financials) & Q4 FY26 Results Release,,,,,
+Important Note,"Following the demerger effective Oct 1, 2025, FY25 & FY26 are official reported CV figures; FY24 is comparative estimate.",,,,,
+,,,,,,
+COLOR CODING LEGEND,,,,,,
+Blue Text,Hard-coded historical inputs and forecast assumptions,,,,,
+Black Text,Same-sheet formulas and calculated subtotals,,,,,
+Green Text,Cross-sheet formula links,,,,,
+,,,,,,
+FORECAST ASSUMPTIONS (FY27E – FY31E),,,,,,
+Driver / Assumption,FY27E,FY28E,FY29E,FY30E,FY31E,Basis / Rationale
+Revenue Growth (%),0.08,0.08500000000000001,0.08,0.075,0.07000000000000001,Domestic CV cycle + exports growth
+EBITDA Margin (%),0.125,0.128,0.13,0.132,0.135,Gradual expansion from FY26 12.3%
+D&A (% of Revenue),0.021,0.021,0.02,0.02,0.02,Consistent with FY26 EBIT/EBITDA spread
+Effective Tax Rate (%),0.25,0.25,0.25,0.25,0.25,Indian corporate tax rate benchmark
+CapEx (% of Revenue),0.035,0.035,0.032,0.03,0.03,Guided range: 2%–4% of revenue
+Dividend Payout (% PAT),0.3,0.3,0.3,0.3,0.3,"FY26 recommended Rs 4/share (~₹1,473 Cr)"

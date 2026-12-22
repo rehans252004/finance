@@ -1,0 +1,18 @@
+COMPARABLE COMPANY & ASSET-BASED VALUATION,,,,,,
+Indian IT Services Peer Multiples (Illustrative) & Book Value Review,,,,,,
+,,,,,,
+Company Name,Share Price (₹),Market Cap (₹ Cr),EV (₹ Cr),EV / Revenue,EV / EBITDA,P / E Ratio
+TCS,4100,1483000,1435000,5.7,21.3,29.8
+HCLTech,1820,494000,475000,4.1,18.2,28.5
+Wipro,560,293000,260000,2.9,14.8,24.2
+Tech Mahindra,1680,164000,158000,3,21.5,36.4
+LTIMindtree,6050,179000,168000,4.4,24.1,37.8
+Peer Average,'=AVERAGE(B5:B9),'=AVERAGE(C5:C9),'=AVERAGE(D5:D9),'=AVERAGE(E5:E9),'=AVERAGE(F5:F9),'=AVERAGE(G5:G9)
+Peer Median (Used in Summary),'=MEDIAN(B5:B9),'=MEDIAN(C5:C9),'=MEDIAN(D5:D9),'=MEDIAN(E5:E9),'=MEDIAN(F5:F9),'=MEDIAN(G5:G9)
+,,,,,,
+,,,,,,
+"ASSET-BASED VALUATION OVERVIEW (INFOSYS, ₹ CRORE)",,,,,,
+Method,Value (₹ Cr),Per Share (₹),Description & Relevance,,,
+Replacement Cost Method,145000,'=B16/'WACC & Beta'!B17,"Estimated cost to rebuild IP, talent base, and delivery centers",,,
+Adjusted Book Value,102000,'=B17/'WACC & Beta'!B17,Book value adjusted for fair value of real estate & intangibles,,,
+Book Value (Net Worth),92000,'=B18/'WACC & Beta'!B17,Historical balance sheet equity; understates asset-light IT firms,,,
